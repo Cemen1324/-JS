@@ -1,0 +1,89 @@
+<script>
+    // Директивы break и continue
+    
+    // Пример с break
+    let c = 1;
+    for (let b = 1; b < 4; ) {
+        alert(b); // Выводит текущее значение b
+        ++c; // Увеличиваем c на 1
+        if (c == 3) break; // Останавливаем цикл, если c равно 3
+    }
+    alert("после цикла for");
+    
+    // Пример с continue
+    for (let i = 0; i < 10; i++) {
+        if (i % 2 == 0) continue; // Пропускаем четные числа
+        alert(i); // Выводит нечетные числа: 1, 3, 5, 7, 9
+    }
+    
+    // Поиск простых чисел до 10
+    metka: for (let i = 2; i < 10; i++) {
+        for (let j = 2; j < i; j++) {
+            if (i % j == 0) continue metka; // Если i делится на j, переходим к следующему i
+        }
+        alert(i); // Выводит простые числа: 2, 3, 5, 7
+    }
+    </script>
+
+
+<script> 
+    let tableValues = "Таблица значений функции y = (2 - x^2) / 2:\n"; 
+    for (let x = -3; x <= 3; x += 0.5) { 
+        let y = (2 - x * x) / 2; 
+        tableValues += `x = ${x.toFixed(1)}, y = ${y.toFixed(2)}\n`; // Используем обратные кавычки
+    } 
+    alert(tableValues); 
+</script>
+
+
+
+
+<script> 
+    function fibonacciSum(n2) { 
+        let sum = 0; 
+        let a = 0, b = 1; 
+     
+        for (let i = 0; i < n2; i++) { 
+            sum += a; 
+            let next = a + b; 
+            a = b; 
+            b = next; 
+        } 
+     
+        return sum; 
+    } 
+     
+    let n2 = 10; // Например, сумма первых 10 чисел Фибоначчи 
+    alert(`Сумма первых ${n2} чисел Фибоначчи: ${fibonacciSum(n2)}`); // Используем обратные кавычки
+</script>
+
+
+<script> 
+    let multiplicationTable = "Таблица умножения:\n"; 
+    for (let i = 1; i <= 10; i++) { 
+        for (let j = 1; j <= 10; j++) { 
+            multiplicationTable += `${i} * ${j} = ${i * j}\n`; // Используем обратные кавычки
+        } 
+        multiplicationTable += "\n"; // добавляем пустую строку между строками таблицы 
+    } 
+    alert(multiplicationTable); 
+</script>
+
+
+<script> 
+    function factorial(n) { 
+        if (n < 0) return "Факториал не определен для отрицательных чисел."; 
+        if (n === 0 || n === 1) return 1; 
+     
+        let result = 1; 
+        for (let i = 2; i <= n; i++) { 
+            result *= i; 
+        } 
+     
+        return result; 
+    } 
+     
+    let n = 5; // Например, факториал числа 5 
+    alert(`Факториал ${n}! = ${factorial(n)}`); // Используем обратные кавычки
+</script>
+    

@@ -1,0 +1,57 @@
+<script>
+    let num1 = parseFloat(prompt("Введите первое число:"));
+    let num2 = parseFloat(prompt("Введите второе число:"));
+    let num3 = parseFloat(prompt("Введите третье число:"));
+    
+    let average = (num1 + num2 + num3) / 3;
+    alert("Среднее из трех чисел: " + average);
+    </script>
+    
+
+
+    <script>
+        let number = parseInt(prompt("Введите число для проверки кратности:"));
+        let divisor = parseInt(prompt("Введите делитель:"));
+        
+        if (number % divisor === 0) {
+            alert(number + " кратно " + divisor);
+        } else {
+            alert(number + " не кратно " + divisor);
+        }
+        </script>
+
+
+<script>
+    let year = parseInt(prompt("Введите год для проверки на високосность:"));
+    
+    if ((year % 400 === 0) || (year % 4 === 0 && year % 100 !== 0)) {
+        alert(year + " является високосным годом.");
+    } else {
+        alert(year + " не является високосным годом.");
+    }
+    </script>
+
+
+<script>
+    let a = parseFloat(prompt("Введите коэффициент a (не равен 0):"));
+    let b = parseFloat(prompt("Введите коэффициент b:"));
+    let c = parseFloat(prompt("Введите коэффициент c:"));
+    
+    if (a === 0) {
+        alert("Коэффициент 'a' не может быть равен нулю.");
+    } else {
+        let discriminant = b * b - 4 * a * c;
+    
+        if (discriminant > 0) {
+            let root1 = (-b + Math.sqrt(discriminant)) / (2 * a);
+            let root2 = (-b - Math.sqrt(discriminant)) / (2 * a);
+            alert("Уравнение имеет два различных корня: " + root1 + " и " + root2);
+        } else if (discriminant === 0) {
+            let root = -b / (2 * a);
+            alert("Уравнение имеет один корень: " + root);
+        } else {
+            alert("Уравнение не имеет действительных корней.");
+        }
+    }
+    </script>
+    

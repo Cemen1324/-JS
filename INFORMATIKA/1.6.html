@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка логических значений</title>
+</head>
+<body>
+    <h1>Проверка значений на истинность и ложность</h1>
+
+    <script>
+        // Проверка значений с помощью функции Boolean()
+        alert(Boolean(1));           // true - любое ненулевое число
+        alert(Boolean(0));           // false - ноль
+        alert(Boolean("СГТУ"));     // true - непустая строка
+        alert(Boolean(""));          // false - пустая строка
+        alert(Boolean());            // false - отсутствие значения (undefined)
+        alert(Boolean(NaN));         // false - Not-a-Number (ошибка)
+        alert(Boolean(null));        // false - значение null
+        alert(Boolean(undefined));   // false - неопределенное значение
+    </script>
+</body>
+</html>

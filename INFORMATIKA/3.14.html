@@ -1,0 +1,81 @@
+<script>
+    function Студент(name, курс) {
+        this.name = name;
+        this.курс = курс;
+        return alert("Фраза"); // будет ли проигнорирован или выведет слово фраза?
+    }
+    
+    let student = new Студент("Вася", 2); // вызов конструктора
+    alert(student.name); // ?? 
+    </script>
+
+
+<script>
+    function Студент_1(name) {
+        this.name = name;
+        this.курс = 1; // фиксируем курс
+    }
+    
+    function Студент_2(name) {
+        this.name = name;
+        this.курс = 1; // фиксируем курс
+    }
+    
+    let студент_1 = new Студент_1("Вася");
+    let студент_2 = new Студент_2("Петя");
+    
+    alert(студент_1.name + " " + студент_1.курс); // Вася 1
+    alert(студент_2.name + " " + студент_2.курс); // Петя 1
+    </script>
+
+
+<script>
+    function User(name, surname) {
+        this.name = name;
+        this.surname = surname;
+        this.вывод = function() {
+            alert(this.name + " " + this.surname); // выводим имя и фамилию
+        };
+    }
+    
+    let user = new User("Вася", "Пупкин");
+    user.вывод(); // Вася Пупкин
+    </script>
+
+
+
+<script>
+    function Студент(name, курс) {
+        this.name = name;
+        this.курс = курс;
+    
+        // Метод вывода свойств
+        this.вывод = function() {
+ // Используем обратные кавычки для шаблонной строки
+    
+            if (this.курс === 5) {
+                this.темаДиплома = "Механика"; // добавляем тему диплома
+
+            }
+    
+            // Перечисляем все свойства объекта
+            for (let key in this) {
+                if (this.hasOwnProperty(key)) {
+// Используем обратные кавычки
+                }
+            }
+    
+            alert(properties);
+        };
+    }
+    
+    let студент = new Студент("Вася", 5);
+    студент.вывод(); // name: Вася, курс: 5, тема диплома: Механика
+    
+    студент.фамилия = "Пупкин"; // добавляем ещё одно свойство
+    студент.вывод(); // name: Вася, курс: 5, тема диплома: Механика, фамилия: Пупкин
+    </script>
+    
+    
+    
+    

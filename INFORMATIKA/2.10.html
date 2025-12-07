@@ -1,0 +1,26 @@
+<script>
+    // Функция: возврат нескольких значений в виде объекта
+    function analyzeNumber(a) {
+        let result = {
+            type: "",
+            value: a
+        };
+        
+        if (a < 0) {
+            result.type = "отрицательное число";
+        } else {
+            result.type = "положительное число";
+        }
+        
+        return result; // Возвращаем объект с результатами
+    }
+    
+    // Вызываем функцию и сохраняем результат
+    let analysis1 = analyzeNumber(-1);
+    let analysis2 = analyzeNumber(1);
+    
+    // Показываем результаты в виде всплывающих окон
+    alert(analysis1.type + ", число: " + analysis1.value); // Выводит "отрицательное число, число: -1"
+    alert(analysis2.type + ", число: " + analysis2.value); // Выводит "положительное число, число: 1"
+    </script>
+    

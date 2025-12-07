@@ -1,0 +1,24 @@
+<script>
+    let arr = [
+        [1, -2, 3, [4, -5, [6, 7]]],
+        [8, [9, 10]]
+    ];
+    
+    let s = 0; // Инициализируем сумму
+    let stack = [...arr]; // Используем стек для обхода
+    
+    while (stack.length > 0) {
+        let current = stack.pop(); // Берем последний элемент из стека
+        if (typeof current === 'number') {
+            s += current; // Если это число, добавляем к сумме
+        } else {
+            for (let i = current.length - 1; i >= 0; i--) { // Обходим элементы массива
+                stack.push(current[i]); // Добавляем их в стек для дальнейшей обработки
+            }
+        }
+    }
+    
+    alert(s); // Вывод: 41
+    </script>
+
+

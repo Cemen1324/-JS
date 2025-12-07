@@ -1,0 +1,22 @@
+<script>
+    function perevod(num, a) {
+        if (a < 2 || a > 36) {
+            return "Основание системы счисления должно быть от 2 до 36.";
+        }
+    
+        let result = '';
+        const digits = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ'; // Символы для систем счисления
+    
+        while (num > 0) {
+            const remainder = num % a; // Остаток от деления
+            result = digits[remainder] + result; // Добавляем символ к результату
+            num = Math.floor(num / a); // Уменьшаем число
+        }
+    
+        return result || '0'; // Если результат пустой, возвращаем '0'
+    }
+    
+    // Пример использования
+    alert(perevod(271, 16)); // Вывод: '10F'
+    </script>
+    

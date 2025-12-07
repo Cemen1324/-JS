@@ -1,0 +1,22 @@
+<script>
+    // Определяем объект student_1
+    let student_1 = { 
+        name: "Вася", 
+        age: 18, 
+        фраза: function() { 
+            alert(this.name); // this указывает на текущий объект
+        } 
+    }; 
+
+    // Вызов метода фраза() для student_1
+    student_1.фраза(); // Вася; здесь this=student_1
+
+    // Копируем ссылку на объект student_1
+    let student_2 = student_1; 
+
+    // Уничтожаем ссылку student_1
+    student_1 = null; 
+
+    // Вызов метода фраза() для student_2
+    student_2.фраза(); // Вася; здесь this=student_2
+</script>

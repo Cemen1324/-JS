@@ -1,0 +1,18 @@
+<script>
+    function ydalenie(str) {
+        let result = ""; // Для хранения результата
+        let seen = new Set(); // Для отслеживания уже встреченных букв
+    
+        for (let char of str) {
+            if (!seen.has(char)) { // Если буква еще не встречалась
+                seen.add(char); // Добавляем букву в множество
+                result += char; // Добавляем букву к результату
+            }
+        }
+        
+        return result; // Возвращаем итоговую строку
+    }
+    
+    alert(ydalenie("бабка")); // вывод: бак
+    </script>
+    

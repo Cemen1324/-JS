@@ -1,0 +1,14 @@
+<script>
+    // Функция: локальные переменные, параметры
+    function sum(a, b) {
+        let strok = "Сумма "; // локальная переменная strok
+        alert(strok + a + " + " + b + " = " + (a + b)); // вывод суммы
+    }
+
+    sum(1, 2); // вызов функции с параметрами 1 и 2
+
+    // Ошибка: переменные a, b и strok недоступны вне функции
+    // alert(a); // Это вызовет ошибку ReferenceError
+    // alert(b); // Это вызовет ошибку ReferenceError
+    // alert(strok); // Это вызовет ошибку ReferenceError
+</script>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Определение типов переменных</title>
+</head>
+<body>
+    <script>
+        // Типы переменных
+        alert("undefined это " + typeof undefined); 
+        alert("0 это " + typeof 0); 
+        alert("10n это " + typeof 10n); 
+        alert("true это " + typeof true); 
+        alert("Вася это " + typeof "Вася"); 
+        alert("Symbol('id') это " + typeof Symbol('id')); 
+        alert("Math это " + typeof Math); 
+        
+        // 1/0 - Infinity
+        alert("1/0 это " + (1 / 0)); 
+        
+        // "строка" / 2 - вызовет NaN
+        try {
+            alert('"строка" / 2 это ' + ("строка" / 2)); 
+        } catch (e) {
+            alert('"строка" / 2 вызывает ошибку: ' + e.message);
+        }
+
+        // null - специальный объект
+        alert("null это " + typeof null); 
+    </script>
+</body>
+</html>

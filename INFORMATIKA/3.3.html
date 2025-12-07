@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Объект Работник</title>
+</head>
+<body>
+    <script>
+        // 1. Создание объекта работник с использованием литеральной записи
+        let workerLiteral = {
+            firstName: "Иван", // имя
+            lastName: "Иванов", // фамилия
+            salary: 50000, // зарплата
+            experience: 5 // стаж в годах
+        };
+
+        // Вывод информации о работнике с использованием литеральной записи
+        alert("Работник (литеральная запись):");
+        alert("Имя: " + workerLiteral.firstName);
+        alert("Фамилия: " + workerLiteral.lastName);
+        alert("Зарплата: " + workerLiteral.salary);
+        alert("Стаж: " + workerLiteral.experience + " лет");
+
+        // 2. Создание объекта работник с использованием функции-конструктора
+        function Worker(firstName, lastName, salary, experience) {
+            this.firstName = firstName; // имя
+            this.lastName = lastName; // фамилия
+            this.salary = salary; // зарплата
+            this.experience = experience; // стаж в годах
+        }
+
+        // Создаем объект работника с помощью конструктора
+        let workerConstructor = new Worker("Петр", "Петров", 60000, 3);
+
+        // Вывод информации о работнике с использованием функции-конструктора
+        alert("Работник (функция-конструктор):");
+        alert("Имя: " + workerConstructor.firstName);
+        alert("Фамилия: " + workerConstructor.lastName);
+        alert("Зарплата: " + workerConstructor.salary);
+        alert("Стаж: " + workerConstructor.experience + " лет");
+    </script>
+</body>
+</html>

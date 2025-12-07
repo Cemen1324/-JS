@@ -1,0 +1,16 @@
+<script>
+    function sum() {
+        let a = 1; // локальная переменная a
+        let b = 2; // локальная переменная b
+        let strok = "Сумма "; // локальная переменная strok
+
+        alert(strok + a + " + " + b + " = " + (a + b)); // (a+b) в скобках, как число
+    }
+
+    sum();
+
+    // Попытка доступа к локальным переменным приведет к ошибке
+    // alert(a); // Это вызовет ошибку ReferenceError
+    // alert(b); // Это вызовет ошибку ReferenceError
+    // alert(strok); // Это вызовет ошибку ReferenceError
+</script>

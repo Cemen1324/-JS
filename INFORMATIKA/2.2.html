@@ -1,0 +1,30 @@
+<script>
+    let number = parseInt(prompt("Введите натуральное число:"));
+    let sumEven = 0;
+    
+    while (number > 0) {
+        let digit = number % 10; // Получаем последнюю цифру
+        if (digit % 2 === 0) { // Проверяем, четная ли цифра
+            sumEven += digit; // Суммируем четные цифры
+        }
+        number = Math.floor(number / 10); // Убираем последнюю цифру
+    }
+    
+    alert("Сумма четных цифр: " + sumEven);
+    </script>
+
+
+
+<script>
+    let number2 = parseInt(prompt("Введите натуральное число:"));
+    let reversedNumber = 0;
+    
+    while (number2 > 0) {
+        let digit = number2 % 10; // Получаем последнюю цифру
+        reversedNumber = reversedNumber * 10 + digit; // Добавляем цифру к новому числу
+        number2 = Math.floor(number2 / 10); // Убираем последнюю цифру
+    }
+    
+    alert("Число в обратном порядке: " + reversedNumber);
+    </script>
+    

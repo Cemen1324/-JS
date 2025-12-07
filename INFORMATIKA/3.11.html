@@ -1,0 +1,17 @@
+<script>
+    let student = {
+        фио: "",
+        курс: 1,
+        ввод() {
+            this.фио = prompt("Введите ФИО:");
+            this.курс = parseInt(prompt("Введите курс:"), 10);
+        },
+        вывод() {
+            alert(this.фио + " курс " + this.курс);
+        }
+    };
+    
+    student.ввод();
+    student.вывод();
+    </script>
+    

@@ -1,0 +1,19 @@
+<script>
+    // Свойство объекта как переменная для функции-метода 
+    let student_1 = { 
+        name: "Вася", 
+        age: 18, 
+        фраза: function() { 
+            alert(student_1.name); // student_1.name - переменная 
+        } 
+    }; 
+
+    student_1.фраза(); // Вася
+
+    // Копируем ссылку на объект
+    let student_2 = student_1; 
+    student_1 = null; // Уничтожаем ссылку student_1 
+
+    // Попытка вызвать метод через student_2
+    student_2.фраза(); // Ошибка
+</script>

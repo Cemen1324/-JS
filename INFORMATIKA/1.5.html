@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Преобразование типов в JavaScript</title>
+</head>
+<body>
+    <script>
+        // Преобразование числа в строку
+        let a = 1;
+        alert("Тип переменной a: " + typeof a); // Вывод: number
+        a = String(a);
+        alert("Тип переменной a после преобразования в строку: " + typeof a); // Вывод: string
+    </script>
+
+    <script>
+        // Преобразование строк в числа с использованием математических операций
+        let a2 = "2";
+        let b = "1";
+        alert("Тип переменной a: " + typeof a2 + "\nТип переменной b: " + typeof b); // Вывод: string, string
+
+        let c = a2 / b; // Деление строк, которые преобразуются в числа
+        alert("Результат деления a / b: " + c + "\nТип результата c: " + typeof c); // Вывод: 2, number
+
+        let d = "1";
+        let i = +d; // Преобразование строки в число с помощью унарного плюса
+        alert("Тип переменной i: " + typeof i); // Вывод: number
+    </script>
+
+    <script>
+        // Преобразование строки в число с использованием Number()
+        let a3 = "1";
+        alert("Тип переменной a: " + typeof a3); // Вывод: string
+        a3 = Number(a); // Преобразование строки в число
+        alert("Тип переменной a после преобразования в число: " + typeof a3); // Вывод: number
+    </script>
+</body>
+</html>

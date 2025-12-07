@@ -1,0 +1,22 @@
+<script>
+    let str = String(prompt("Введите строку чисел", "12gf345hhg")); 
+    let str1 = ""; // Строка для четных чисел 
+    let str2 = ""; // Строка для нечетных чисел 
+
+    function razbit(str) {
+        for (let char of str) {
+            // Проверяем, является ли символ числом
+            if (!isNaN(char) && char !== ' ') {
+                let num = parseInt(char); // Преобразуем символ в число
+                if (num % 2 === 0) {
+                    str1 += char; // Добавляем к четным
+                } else {
+                    str2 += char; // Добавляем к нечетным
+                }
+            }
+        }
+        alert(Четные: ${str1}\nНечетные: ${str2});
+    }
+
+    razbit(str); // Вызов функции с введенной строкой
+</script>

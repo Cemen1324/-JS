@@ -1,0 +1,96 @@
+<script>
+    let a = 12345;
+    let rez = a.toString().split('').reverse().join('');
+    alert(rez); // 54321
+</script>
+
+
+<script>
+    let numbers = [5, 3, 8, 1, 4];
+    let max = Math.max(...numbers);
+    let min = Math.min(...numbers);
+    let difference = max - min;
+    alert(difference); // 7 (8 - 1)
+</script>
+
+
+<script>
+    let arr = [
+        [1, -2, 3, [4, -5, [6, 7]]],
+        [8, [9, 10]]
+    ];
+
+    const sumArray = (array) => {
+        return array.reduce((acc, val) => {
+            return acc + (Array.isArray(val) ? sumArray(val) : val);
+        }, 0);
+    };
+
+    let s = sumArray(arr);
+    alert(s); // 41
+</script>
+
+<script>
+    function Шифр_машина() {
+        this.dictionary = {};
+
+        this.добавить_в_словарь = function(fakeWord, realWord) {
+            this.dictionary[fakeWord] = realWord;
+        };
+
+        this.расшифровка = function(encodedString) {
+            return encodedString.split(',').map(word => this.dictionary[word.trim()] || word).join(' ');
+        };
+    }
+
+    let мояШифрМашина = new Шифр_машина();
+    мояШифрМашина.добавить_в_словарь("автоматчик", "получил зачет автоматом");
+    мояШифрМашина.добавить_в_словарь("алибабаевич", "Вася");
+
+    alert(мояШифрМашина.расшифровка("алибабаевич, автоматчик")); // Вася получил зачет автоматом
+
+    мояШифрМашина.добавить_в_словарь("врубель", "умный");
+    alert(мояШифрМашина.расшифровка("алибабаевич, врубель, автоматчик")); // Вася умный получил зачет автоматом
+</script>
+
+
+<script>
+    function Студент(курс, name) {
+        this.курс = курс;
+        this.name = name;
+        this.оценкаЕГЭ = 0;
+
+        this.вывод = function(arr) {
+            this.оценкаЕГЭ = arr.reduce((acc, score) => acc + score, 0);
+            alert(this.name + " - оценка ЕГЭ " + this.оценкаЕГЭ);
+        };
+    }
+
+    let вася = new Студент(1, "Вася");
+    вася.вывод([80, 85, 90]); // Вася - оценка ЕГЭ 255
+</script>
+
+
+<script>
+    let obj = {
+        "Иванова Мария": 41,
+        "Петрова Галина": 39,
+        "Сидоров Николай": 52
+    };
+
+    function sort(obj) {
+        let sortedEntries = Object.entries(obj).sort((a, b) => a[1] - b[1]);
+        return Object.fromEntries(sortedEntries);
+    }
+
+    // До обработки:
+    for (let elem in obj) {
+        alert(elem + " - " + obj[elem]);
+    }
+
+    // После обработки функцией:
+    let newobj = sort(obj);
+    for (let elem in newobj) {
+        alert(elem + " - " + newobj[elem]);
+    }
+</script>
